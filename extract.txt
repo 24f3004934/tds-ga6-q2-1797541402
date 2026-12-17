@@ -1,0 +1,5 @@
+import json, requests, os
+# Instructions:
+# 1. Fetch the chart page and parse the SVG/Canvas data points.
+# 2. Extract assignment ID and date codes mapped to whole-dollar integers.
+# 3. Post to report.json endpoint.
